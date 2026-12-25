@@ -27,6 +27,27 @@ Finds traffic signs in a road camera picture, names them, and announces each one
 
 [Watch the demo (3:36)](https://drive.google.com/file/d/1sJ7eqG6Bx4WYptDfKAabuXH7_9Qoc9n2/view)
 
+### RealOrAI: detecting AI-generated images
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="https://drive.google.com/file/d/1vW7uoWIkdjO83y61X4o22oa4h0o7SWAN/view"><img src="https://raw.githubusercontent.com/Mowelgendy/Mowelgendy/HEAD/images/realorai-demo-ai.jpg" alt="Demo: an AI-generated photo, verdict AI-generated" width="100%"></a><br><sub>AI-generated photo: 4 of 6 models say AI</sub></td>
+    <td align="center" width="50%"><a href="https://drive.google.com/file/d/1vW7uoWIkdjO83y61X4o22oa4h0o7SWAN/view"><img src="https://raw.githubusercontent.com/Mowelgendy/Mowelgendy/HEAD/images/realorai-demo-real.jpg" alt="Demo: a real phone photo, verdict real" width="100%"></a><br><sub>Real phone photo: 5 of 6 models say real</sub></td>
+  </tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/Mowelgendy/Mowelgendy/HEAD/images/realorai-robustness.png" alt="Accuracy of five detectors as images are compressed, resized and blurred" width="70%">
+
+Takes an image and says whether it is real or AI-generated, with a confidence score and a heat-map. We compared four detectors and tested whether they survive the compression and resizing of messaging apps. Team of 4.
+
+- **97.0%** accuracy on the CIFAKE test set with my CNN, trained from scratch (the original paper's best: 92.98%)
+- **63.7% to 93.0%** after simulated messaging-app processing, once I trained it on degraded images too
+- **What we learned:** on images from newer generators, every detector trained on CIFAKE dropped to near chance (AUC about 0.5). Retraining the same ResNet-18 on modern images raised it to 0.74, so the training data mattered more than the model
+
+**My part:** the CNN from scratch, the robustness experiments and the fusion model. `Python` `PyTorch` `Computer vision`
+
+[Watch the demo (2 min)](https://drive.google.com/file/d/1vW7uoWIkdjO83y61X4o22oa4h0o7SWAN/view)
+
 ### [E-JUST Guest Housing Booking System](https://github.com/NourAtef112/Hotel-Booking-System)
 
 <table>
