@@ -1,16 +1,55 @@
-## Hi there 👋
+# Mohamed ElGendy
 
-<!--
-**Mowelgendy/Mowelgendy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at the Egypt-Japan University of Science and Technology (E-JUST), graduating in 2028. I work on machine learning and computer vision, backend and testing, and embedded systems and robotics. I also founded and run two small businesses.
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/mowelgendy)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### [Traffic sign recognition, tested in CARLA](https://github.com/Mowelgendy/GTSRB-traffic-sign-recognition-with-CARLA)
+
+[![The system driving in the CARLA simulator](https://raw.githubusercontent.com/Mowelgendy/GTSRB-traffic-sign-recognition-with-CARLA/HEAD/report/figures/demo/clear.jpg)](https://drive.google.com/file/d/1sJ7eqG6Bx4WYptDfKAabuXH7_9Qoc9n2/view)
+
+Finds traffic signs in a road camera picture, names them, and announces each one once.
+
+- **99.5%** classifier accuracy on the GTSRB test set, with a network of 823k parameters
+- **54.9% to 97.0%** of signs found and read in a simulated town no model had seen, before and after our CARLA training
+- **62 FPS** on a laptop GPU
+
+**My part:** team leader (3 people), classifier, integration and GPU training. `Python` `PyTorch` `YOLO11` `CARLA`
+
+[Watch the demo (3:36)](https://drive.google.com/file/d/1sJ7eqG6Bx4WYptDfKAabuXH7_9Qoc9n2/view)
+
+### [E-JUST Guest Housing Booking System](https://github.com/NourAtef112/Hotel-Booking-System)
+
+A web platform that replaces phone-based room reservations at my university, with online payment and an admin dashboard. Team of 5.
+
+**My part:** the admin API and the testing: 20 Playwright end-to-end tests, Gherkin feature files, and a QA report that documented 8 bugs. `FastAPI` `PostgreSQL` `React` `Playwright`
+
+### [Ardents Fantazy](https://github.com/Mowelgendy/Scout-Fantazy)
+
+A fantasy-league style points and attendance app for my scout group, used on phones in Arabic and English. Built and maintained by me, running entirely on free tiers.
+
+**Inside:** three access levels enforced in the database with Row Level Security, live rankings, and PDF and CSV export. `JavaScript` `Supabase` `PostgreSQL` `Cloudflare Pages`
+
+### [ChicFinder](https://github.com/yassinalamelden/ChicFinder)
+
+Upload a photo of an outfit and find similar pieces from Egyptian brands. Team project; I worked on the frontend. `Python` `FastAPI` `FashionCLIP` `FAISS`
+
+## Tools
+
+| | |
+|---|---|
+| **Languages** | Python, C++, C, Java, JavaScript, SQL, AVR assembly |
+| **AI** | Machine learning, deep learning, computer vision (PyTorch, YOLO, OpenCV) |
+| **Web and data** | FastAPI, PostgreSQL, Supabase |
+| **Testing** | Playwright, pytest, Gherkin |
+| **Embedded and robotics** | Arduino, robotics, AVR (ATmega328P): timers, interrupts, ADC, UART, SPI |
+
+## Beyond code
+
+- **Founder and owner of two businesses:** GBooth, a photobooth business, and ElGendy Market
+- **Competitions:** 84th nationally in ECPC 2025 (competitive programming), and top 10 in RoboCup Junior in middle school
+- **Furniture design:** some background and hands-on design work
+- **Scout leader:** which is where Ardents Fantazy came from
+- **Languages:** Arabic, English and French (DELF B2)
