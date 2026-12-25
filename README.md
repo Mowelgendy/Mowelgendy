@@ -4,6 +4,11 @@ Computer Engineering student at the Egypt-Japan University of Science and Techno
 
 [LinkedIn](https://www.linkedin.com/in/mowelgendy)
 
+## Experience
+
+- **Information Technology Institute (ITI):** internship, Internet of Things (IoT) track
+- **Triangle:** two-month internship, web and software engineering with AI track
+
 ## Projects
 
 ### [Traffic sign recognition, tested in CARLA](https://github.com/Mowelgendy/GTSRB-traffic-sign-recognition-with-CARLA)
@@ -92,7 +97,7 @@ Upload a photo of an outfit and find similar pieces from Egyptian brands. Team p
 | **Web and data** | FastAPI, PostgreSQL, Supabase |
 | **Testing** | Playwright, pytest, Gherkin |
 | **Practices** | Software engineering, project management, prompt engineering, AI-assisted development |
-| **Embedded and robotics** | Arduino, robotics, AVR (ATmega328P): timers, interrupts, ADC, UART, SPI |
+| **Embedded and robotics** | Arduino, IoT, robotics, AVR (ATmega328P): timers, interrupts, ADC, UART, SPI |
 
 ## Beyond code
 
