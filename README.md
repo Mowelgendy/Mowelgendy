@@ -10,6 +10,13 @@ Computer Engineering student at the Egypt-Japan University of Science and Techno
 
 [![The system driving in the CARLA simulator](https://raw.githubusercontent.com/Mowelgendy/GTSRB-traffic-sign-recognition-with-CARLA/HEAD/report/figures/demo/clear.jpg)](https://drive.google.com/file/d/1sJ7eqG6Bx4WYptDfKAabuXH7_9Qoc9n2/view)
 
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="https://drive.google.com/file/d/1sJ7eqG6Bx4WYptDfKAabuXH7_9Qoc9n2/view"><img src="https://raw.githubusercontent.com/Mowelgendy/GTSRB-traffic-sign-recognition-with-CARLA/HEAD/report/figures/demo/rain.jpg" alt="Speed limit 30 read in heavy rain" width="100%"></a><br><sub>Heavy rain</sub></td>
+    <td align="center" width="50%"><a href="https://drive.google.com/file/d/1sJ7eqG6Bx4WYptDfKAabuXH7_9Qoc9n2/view"><img src="https://raw.githubusercontent.com/Mowelgendy/GTSRB-traffic-sign-recognition-with-CARLA/HEAD/report/figures/demo/night.jpg" alt="Speed limit 30 read at night" width="100%"></a><br><sub>Night</sub></td>
+  </tr>
+</table>
+
 Finds traffic signs in a road camera picture, names them, and announces each one once.
 
 - **99.5%** classifier accuracy on the GTSRB test set, with a network of 823k parameters
@@ -22,17 +29,36 @@ Finds traffic signs in a road camera picture, names them, and announces each one
 
 ### [E-JUST Guest Housing Booking System](https://github.com/NourAtef112/Hotel-Booking-System)
 
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="https://github.com/NourAtef112/Hotel-Booking-System"><img src="https://raw.githubusercontent.com/NourAtef112/Hotel-Booking-System/HEAD/docs/screenshots/home.png" alt="Booking site home page" width="100%"></a><br><sub>Booking site</sub></td>
+    <td align="center" width="50%"><a href="https://github.com/NourAtef112/Hotel-Booking-System"><img src="https://raw.githubusercontent.com/NourAtef112/Hotel-Booking-System/HEAD/docs/screenshots/admin-housekeeping.png" alt="Admin dashboard, housekeeping board" width="100%"></a><br><sub>Admin dashboard</sub></td>
+  </tr>
+</table>
+
 A web platform that replaces phone-based room reservations at my university, with online payment and an admin dashboard. Team of 5.
 
 **My part:** the admin API and the testing: 20 Playwright end-to-end tests, Gherkin feature files, and a QA report that documented 8 bugs. `FastAPI` `PostgreSQL` `React` `Playwright`
 
 ### [Ardents Fantazy](https://github.com/Mowelgendy/Scout-Fantazy)
 
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://github.com/Mowelgendy/Scout-Fantazy"><img src="https://raw.githubusercontent.com/Mowelgendy/Scout-Fantazy/HEAD/docs/screenshots/02-round.png" alt="Ranking with podium" width="100%"></a><br><sub>Live ranking</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/Mowelgendy/Scout-Fantazy"><img src="https://raw.githubusercontent.com/Mowelgendy/Scout-Fantazy/HEAD/docs/screenshots/05-leader-give.png" alt="Leader gives points to several members" width="100%"></a><br><sub>Giving points</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/Mowelgendy/Scout-Fantazy"><img src="https://raw.githubusercontent.com/Mowelgendy/Scout-Fantazy/HEAD/docs/screenshots/13-leader-chefs.png" alt="Leaders page" width="100%"></a><br><sub>Managing leaders</sub></td>
+  </tr>
+</table>
+
+<sub>Screenshots use made-up demo names.</sub>
+
 A fantasy-league style points and attendance app for my scout group, used on phones in Arabic and English. Built and maintained by me, running entirely on free tiers.
 
 **Inside:** three access levels enforced in the database with Row Level Security, live rankings, and PDF and CSV export. `JavaScript` `Supabase` `PostgreSQL` `Cloudflare Pages`
 
 ### [ChicFinder](https://github.com/yassinalamelden/ChicFinder)
+
+<a href="https://github.com/yassinalamelden/ChicFinder"><img src="https://raw.githubusercontent.com/yassinalamelden/ChicFinder/HEAD/docs/images/results.png" alt="Matching clothes found for an uploaded photo" width="100%"></a>
 
 Upload a photo of an outfit and find similar pieces from Egyptian brands. Team project; I worked on the frontend. `Python` `FastAPI` `FashionCLIP` `FAISS`
 
