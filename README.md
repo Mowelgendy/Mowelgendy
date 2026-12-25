@@ -44,6 +44,7 @@ Upload a photo of an outfit and find similar pieces from Egyptian brands. Team p
 | **AI** | Machine learning, deep learning, computer vision (PyTorch, YOLO, OpenCV) |
 | **Web and data** | FastAPI, PostgreSQL, Supabase |
 | **Testing** | Playwright, pytest, Gherkin |
+| **Practices** | Software engineering, project management, prompt engineering, AI-assisted development |
 | **Embedded and robotics** | Arduino, robotics, AVR (ATmega328P): timers, interrupts, ADC, UART, SPI |
 
 ## Beyond code
